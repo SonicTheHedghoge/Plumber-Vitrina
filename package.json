@@ -1,5 +1,5 @@
 {
-  "name": "plomberie-express-tunis",
+  "name": "Plumber-Vitrina",
   "version": "1.0.0",
   "scripts": {
     "build": "next build",
@@ -10,4 +10,5 @@
     "react": "latest",
     "react-dom": "latest"
   }
+
 }
